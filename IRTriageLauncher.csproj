@@ -5,9 +5,11 @@
     <TargetFramework>net8.0-windows</TargetFramework>
     <RootNamespace>IRTriageLauncher</RootNamespace>
     <AssemblyName>EFD_Tool</AssemblyName>
-    <Version>3.7.0</Version>
+    <Version>3.7.1</Version>
     <Product>COPHER - Cyber Offense Prevention, Hunting &amp; Endpoint Response</Product>
     <Company>Cyber Offense Prevention, Hunting &amp; Endpoint Response</Company>
+    <Copyright>Copyright (c) Cyber Offense Prevention, Hunting &amp; Endpoint Response</Copyright>
+    <Description>COPHER Windows endpoint incident response and darkweb forensics launcher</Description>
     <Nullable>disable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>
     <LangVersion>latest</LangVersion>

@@ -347,7 +347,7 @@ Stop-Transcript | Out-Null
             Console.OutputEncoding = Encoding.UTF8;
             try { Console.Title = "COPHER - Cyber Offense Prevention, Hunting & Endpoint Response"; } catch { } // no console attached (e.g. CI)
 
-            string version = "3.7.0";
+            string version = "3.7.1";
             try
             {
                 Assembly asm = Assembly.GetExecutingAssembly();
