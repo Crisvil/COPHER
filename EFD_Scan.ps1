@@ -214,7 +214,7 @@ Invoke-Check "Collecting candidate files from $($roots.Count) folders/drives (li
     }
 }
 
-$processes = @()
+$script:processes = @()
 Invoke-Check 'Running process images' {
     if ($folderOnly) { Write-Host '    [-] Folder scan: running process images skipped (outside the chosen scope)' -ForegroundColor Yellow; return }
     $script:processes = @(Get-CimInstance Win32_Process | Select-Object ProcessId, Name, ExecutablePath, CommandLine)
@@ -224,6 +224,7 @@ Invoke-Check 'Running process images' {
         }
     }
 }
+$processes = @($script:processes)
 $procByPath = @{}
 foreach ($p in $processes) { if ($p.ExecutablePath) { $procByPath[$p.ExecutablePath.ToLowerInvariant()] = $p } }
 
